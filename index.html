@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MapKing widget test host · visit-milwaukee-2</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <style>
+      :root {
+        --ink: #1b2430;
+        --muted: #5a6474;
+        --line: #e4e7ec;
+        --bg: #fbfaf7;
+        --accent: #1d5b8f;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font:
+          16px/1.6 Georgia,
+          "Times New Roman",
+          serif;
+        color: var(--ink);
+        background: var(--bg);
+      }
+      .notice {
+        margin: 0;
+        padding: 8px 16px;
+        background: #fff4d6;
+        border-bottom: 1px solid #f0dca0;
+        font: 600 13px/1.4 system-ui, sans-serif;
+        text-align: center;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 14px 24px;
+        background: #fff;
+        border-bottom: 1px solid var(--line);
+        font-family: system-ui, sans-serif;
+      }
+      header b {
+        font-size: 17px;
+      }
+      nav {
+        display: flex;
+        gap: 18px;
+        font-size: 14px;
+      }
+      nav a {
+        color: var(--ink);
+        text-decoration: none;
+      }
+      nav a:hover,
+      nav a:focus-visible {
+        text-decoration: underline;
+      }
+      .hero {
+        padding: 72px 24px 56px;
+        text-align: center;
+        background: linear-gradient(180deg, #e8eef4, var(--bg));
+      }
+      .hero h1 {
+        margin: 0 0 12px;
+        font-size: clamp(30px, 5vw, 48px);
+        line-height: 1.15;
+      }
+      .hero p {
+        max-width: 640px;
+        margin: 0 auto;
+        color: var(--muted);
+        font-size: 18px;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 24px 20px 96px;
+      }
+      h2 {
+        margin: 48px 0 8px;
+        font-size: 26px;
+      }
+      .tag {
+        margin: 28px 0 8px;
+        font: 600 12px/1 system-ui, sans-serif;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+      .tag code {
+        text-transform: none;
+        letter-spacing: 0;
+      }
+      [data-mk-embed] {
+        margin: 0 0 8px;
+      }
+      footer {
+        padding: 32px 20px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font: 13px/1.5 system-ui, sans-serif;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <p class="notice" role="note">
+      Production test page for MapKing widgets. Not an official tourism site;
+      the copy is placeholder text.
+    </p>
+
+    <header>
+      <b>Weekend in Milwaukee</b>
+      <nav aria-label="Main">
+        <a href="#eat">Eat &amp; drink</a>
+        <a href="#explore">Explore</a>
+        <a href="#areas">Neighborhoods</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>A long weekend by the lake</h1>
+      <p>
+        Breweries, a riverwalk, festivals and neighborhoods worth an afternoon
+        each. Placeholder copy for testing the MapKing widgets in production on
+        a site that is not MapKing's own domain.
+      </p>
+    </section>
+
+    <main>
+      <h2 id="eat">Eat &amp; drink</h2>
+      <p>
+        Start with a brewery crawl. The city has a long brewing history, and
+        many taprooms are a short walk from each other. Pace yourself, try a
+        flight, and leave room for a fish fry on Friday.
+      </p>
+
+      <h2 id="explore">Explore</h2>
+      <p>
+        Walk the riverwalk from end to end, then head to the lakefront for the
+        art museum and the long paths along the water. Summer brings a festival
+        almost every weekend.
+      </p>
+
+      <h2 id="areas">Neighborhoods</h2>
+      <p>
+        Each neighborhood has its own feel: old warehouses turned into
+        restaurants, a historic market, and quiet streets lined with cafés.
+        Pick two and give each an afternoon.
+      </p>
+    </main>
+
+    <footer>
+      MapKing widget live test host · placeholder content · not affiliated with
+      any tourism organization.
+    </footer>
+
+    <!-- Once, before </body>: loads every widget of the experience
+         visit-milwaukee-2 (side tab, floating, nav links). -->
+    <script async src="https://mapking.vercel.app/v1/widget.js"
+      data-experience="visit-milwaukee-2"></script>
+  </body>
+</html>
